@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for the Net Blocker mobile application.">
+  <meta name="theme-color" content="#075dff">
+  <link rel="icon" type="image/png" href="app-icon.png">
+  <title>Net Blocker Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      background: #f4f7fc;
+      color: #101828;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      width: min(900px, 100%);
+      margin: 0 auto;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.96);
+      border: 1px solid #dde4ef;
+      border-radius: 20px;
+      box-shadow: 0 12px 40px rgba(7, 40, 95, 0.09);
+    }
+    header { text-align: center; margin-bottom: 32px; }
+    .app-icon {
+      width: 88px;
+      height: 88px;
+      margin-bottom: 18px;
+      border-radius: 20px;
+      box-shadow: 0 10px 24px rgba(7, 93, 255, 0.25);
+    }
+    h1 { margin: 0 0 8px; color: #075dff; line-height: 1.2; }
+    h2 {
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      color: #07378f;
+      border-bottom: 1px solid #dde4ef;
+      line-height: 1.3;
+    }
+    p, li { margin: 10px 0; }
+    ul { padding-left: 24px; }
+    a { color: #075dff; }
+    nav { margin-top: 16px; }
+    nav a { margin: 0 8px; font-weight: 600; }
+    code { overflow-wrap: anywhere; }
+    .updated { color: #5f6c80; }
+    footer { margin-top: 44px; text-align: center; color: #5f6c80; font-size: 14px; }
+    @media (max-width: 640px) {
+      body { padding: 0; }
+      main { padding: 28px 18px; border: 0; border-radius: 0; }
+      .app-icon { width: 76px; height: 76px; border-radius: 18px; }
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #040913; color: #e8eef8; }
+      main { background: rgba(10, 20, 35, 0.97); border-color: #26364d; box-shadow: none; }
+      h1 { color: #57adff; }
+      h2 { color: #8bc6ff; border-color: #26364d; }
+      a { color: #72b8ff; }
+      .updated, footer { color: #a9b6c8; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="app-icon" src="app-icon.png" alt="Net Blocker app icon" width="88" height="88">
+    <h1>Net Blocker Privacy Policy</h1>
+    <p class="updated"><strong>Effective:</strong> August 31, 2026</p>
+    <nav aria-label="Legal pages">
+      <a href="./" aria-current="page">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+  </header>
+
+  <h2>Introduction</h2>
+  <p>This Privacy Policy explains what information the Net Blocker mobile application accesses, how that information is used and stored, how the application handles network traffic, and the choices available to you. Net Blocker is developed by Jasim Khan ("we", "our", or "us").</p>
+  <p>Please review this Privacy Policy before using Net Blocker. If you do not agree with these practices, do not use the application.</p>
+
+  <h2>Current Functionality and Platform Differences</h2>
+  <p>Net Blocker provides user-controlled application network blocking on supported Android devices. When you select an application for blocking and approve Android's VPN permission, Net Blocker creates an on-device VPN interface and routes only the selected application's packets into that interface, where they are discarded.</p>
+  <p>Net Blocker does not send blocked traffic to a remote VPN server. It is not an anonymity service, location-changing VPN, antivirus product, firewall for an entire network, or threat-detection service.</p>
+  <p>The current iOS version does not provide consumer per-application network blocking. It displays platform-capability information because the required Network Extension and managed per-app VPN capabilities are not available in the current release.</p>
+
+  <h2>Network Traffic Handling</h2>
+  <p>On Android, packets produced by applications you choose to block enter a local virtual network interface. Net Blocker reads those packets only as required to remove them from the interface and discard them.</p>
+  <p>Net Blocker does not parse packet contents, inspect destinations, resolve or record DNS requests, proxy or forward packets, retain traffic metadata, build browsing profiles, or operate a remote traffic-processing server.</p>
+  <p>Android displays its system VPN indicator and a persistent foreground-service notification while protection is active.</p>
+
+  <h2>Application Information</h2>
+  <p>On Android, Net Blocker accesses information about launchable applications installed on your device so you can choose which applications to block. This information can include an application's display name, package identifier, icon, and whether Android classifies it as a system application.</p>
+  <p>The installed-application list is used locally to display and filter the application controls. Net Blocker does not upload the list to a Net Blocker server. Package identifiers for applications you select are stored in private Android application preferences so the blocking rules can be restored.</p>
+
+  <h2>Information Stored on Your Device</h2>
+  <p>Net Blocker stores the following information locally:</p>
+  <ul>
+    <li>Onboarding completion and acceptance of the in-app VPN disclosure.</li>
+    <li>Appearance and application-display preferences.</li>
+    <li>The restore-after-reboot and notification preferences.</li>
+    <li>Package identifiers for applications selected for blocking.</li>
+    <li>Whether protection was running, for user-enabled reboot restoration.</li>
+    <li>Up to 100 local activity events describing actions such as protection starting or stopping, an application being blocked or unblocked, permission changes, service errors, or VPN conflicts.</li>
+    <li>Limited onboarding progress timestamps and page counters used locally to preserve onboarding state.</li>
+  </ul>
+  <p>Short-lived performance timings are held only in application memory for local troubleshooting and are not transmitted to us.</p>
+
+  <h2>Permissions and Device Access</h2>
+  <ul>
+    <li><strong>VPN permission:</strong> Required on Android before Net Blocker can create its local VPN interface. The permission is presented by Android.</li>
+    <li><strong>Foreground service and notifications:</strong> Used to keep active protection visible and running subject to Android's background-execution rules.</li>
+    <li><strong>Boot completed:</strong> Used to restore protection after a reboot only when restoration is enabled and the locally stored state indicates that protection was previously running.</li>
+    <li><strong>Installed application access:</strong> Used to list launchable applications and their locally available labels and icons.</li>
+    <li><strong>Internet and network access:</strong> Declared for the application runtime. Net Blocker's blocking service does not forward selected applications' traffic to a Net Blocker server.</li>
+  </ul>
+  <p>You can deny or revoke VPN and notification permissions through your device settings. Doing so may prevent protection from starting or continuing.</p>
+
+  <h2>Accounts, Servers, Advertising, and Analytics</h2>
+  <p>Net Blocker does not currently provide user accounts, cloud synchronization, or a Net Blocker-operated backend.</p>
+  <p>The current application does not initialize an advertising SDK and does not display ads. It does not integrate a remote analytics or crash-reporting provider.</p>
+  <p>Technical errors may be written to ordinary development or operating-system logs. Net Blocker does not automatically upload those logs to us.</p>
+
+  <h2>How Information Is Used</h2>
+  <p>Local information is used to display applications, apply your blocking selections, show protection status and local activity, restore your chosen settings, support reboot restoration when enabled, and troubleshoot operation on your device.</p>
+  <p>We do not sell personal information, installed-application information, package selections, or network information. We do not use those categories for advertising or behavioral profiling.</p>
+
+  <h2>Retention and Deletion</h2>
+  <p>Preferences, selected package identifiers, and local activity remain on the device until you change or delete them, clear the application's storage through Android or iOS, or uninstall Net Blocker.</p>
+  <p>You can unblock individual applications or all selected applications through the application controls. The in-app local-data deletion control removes React Native preferences, onboarding and consent state, and local activity. Clearing Net Blocker's application storage in system settings or uninstalling it removes the application's private local data, including native Android blocking preferences.</p>
+  <p>Android application backup is disabled in the current Android release.</p>
+
+  <h2>Data Sharing and Third Parties</h2>
+  <p>Net Blocker does not share blocked packet contents, browsing history, destinations, DNS requests, traffic metadata, installed-application lists, or blocking selections with us or advertisers.</p>
+  <p>Your operating system, application store, device manufacturer, or services you independently use may process information under their own terms and privacy policies. Net Blocker relies on Android and iOS system facilities and open-source application libraries, but it does not use those libraries to operate a Net Blocker data-collection service.</p>
+
+  <h2>Data Security</h2>
+  <p>Net Blocker keeps its saved information in private application storage provided by the operating system and does not operate a remote database for application selections or network activity.</p>
+  <p>No device, software, or storage mechanism can be guaranteed to be completely secure. You are responsible for maintaining appropriate access controls and security updates on your device.</p>
+
+  <h2>Your Choices</h2>
+  <p>You decide which applications to block, when protection runs, whether protection may be restored after reboot, whether system applications appear in the list, and how the application's available preferences are configured. Android may still require a foreground-service notification whenever protection is active.</p>
+  <p>You can stop protection, remove blocking rules, revoke VPN permission, clear local activity and preferences, clear application storage, or uninstall Net Blocker.</p>
+
+  <h2>Children's Privacy</h2>
+  <p>Net Blocker is a general-audience utility and is not directed specifically to children. It does not provide accounts or operate a server that knowingly collects children's personal information.</p>
+  <p>If you are below the age required by local law to agree to this Policy, use Net Blocker only with the permission or supervision of a parent or legal guardian.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>We may update this Privacy Policy to reflect changes to Net Blocker, applicable requirements, or platform capabilities. The current version will be published on this page with its effective date.</p>
+
+  <h2>Contact Us</h2>
+  <p>Questions about this Privacy Policy may be sent to <a href="mailto:zasimkhan3@gmail.com">zasimkhan3@gmail.com</a>.</p>
+
+  <footer>© 2026 Jasim Khan. Net Blocker. All rights reserved.</footer>
+</main>
+</body>
+</html>
